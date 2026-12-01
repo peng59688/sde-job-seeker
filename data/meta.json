@@ -1,12 +1,13 @@
 {
- "updated_at": "2026-11-29",
- "jobs": 651,
+ "updated_at": "2026-12-01",
+ "jobs": 626,
  "companies": 181,
- "companies_with_jobs": 75,
+ "companies_with_jobs": 74,
  "carried_over": 5,
  "errors": [
   "LinkedIn: HTTPError HTTP Error 404: Not Found",
-  "Chronosphere: HTTPError HTTP Error 404: Not Found"
+  "Chronosphere: HTTPError HTTP Error 404: Not Found",
+  "xAI: HTTPError HTTP Error 404: Not Found"
  ],
  "note": "refreshed daily by .github/workflows/refresh.yml"
 }
