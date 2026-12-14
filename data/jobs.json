@@ -953,32 +953,6 @@
  },
  {
   "company": "Airwallex",
-  "title": "Senior Backend Engineer, Spend",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://jobs.ashbyhq.com/airwallex/8c7f2601-c8c6-44e8-855e-699ad8ba3bda",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "api",
-   "api design",
-   "apis",
-   "aws",
-   "gcp",
-   "go",
-   "grafana",
-   "java",
-   "kotlin",
-   "observability",
-   "prometheus",
-   "rest api",
-   "spring"
-  ],
-  "jd_note": "5522 chars"
- },
- {
-  "company": "Airwallex",
   "title": "Senior Data Engineer (San Francisco)",
   "location": "Remote",
   "tag": "数据/AI",
@@ -1926,10 +1900,11 @@
   "location": "Seattle",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008",
+  "url": "http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
+   "api",
    "aws",
    "datadog",
    "dynamodb",
@@ -1937,7 +1912,6 @@
    "grpc",
    "http",
    "https",
-   "incident response",
    "java",
    "json",
    "kafka",
@@ -1948,7 +1922,7 @@
    "rails",
    "redis"
   ],
-  "jd_note": "9521 chars"
+  "jd_note": "8596 chars"
  },
  {
   "company": "Brex",
@@ -3955,7 +3929,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://jobs.dropbox.com/listing/7752226?gh_jid=7752226",
+  "url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -3967,7 +3941,7 @@
    "python",
    "rust"
   ],
-  "jd_note": "10392 chars"
+  "jd_note": "10729 chars"
  },
  {
   "company": "Dropbox",
@@ -3975,7 +3949,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "SDE2/mid",
-  "url": "https://jobs.dropbox.com/listing/7758123?gh_jid=7758123",
+  "url": "https://jobs.dropbox.com/listing/7172713?gh_jid=7172713",
   "jd_fetched": true,
   "jd_keywords": [
    "c++",
@@ -3985,7 +3959,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "9762 chars"
+  "jd_note": "9899 chars"
  },
  {
   "company": "Dropbox",
@@ -4592,7 +4566,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -4740,7 +4714,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955480002",
   "jd_fetched": true,
   "jd_keywords": [
    "agentic",
@@ -4756,7 +4730,7 @@
    "prompt",
    "prompt engineering"
   ],
-  "jd_note": "10325 chars"
+  "jd_note": "9176 chars"
  },
  {
   "company": "GitLab",
