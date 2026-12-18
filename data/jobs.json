@@ -23,15 +23,17 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7799329003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
-   "go",
+   "dbt",
    "https",
+   "pipelines",
+   "python",
    "sql"
   ],
-  "jd_note": "7513 chars"
+  "jd_note": "7189 chars"
  },
  {
   "company": "Affirm",
@@ -225,7 +227,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003",
   "jd_fetched": true,
   "jd_keywords": [
    "agentic",
@@ -273,7 +275,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
   "jd_fetched": true,
   "jd_keywords": [
    "aws",
@@ -284,7 +286,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "6375 chars"
+  "jd_note": "8382 chars"
  },
  {
   "company": "Affirm",
@@ -292,7 +294,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8034649003",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -309,7 +311,7 @@
    "python",
    "system design"
   ],
-  "jd_note": "9711 chars"
+  "jd_note": "7592 chars"
  },
  {
   "company": "Affirm",
@@ -361,7 +363,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201463003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201465003",
   "jd_fetched": true,
   "jd_keywords": [
    "aws",
@@ -374,7 +376,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "6401 chars"
+  "jd_note": "6540 chars"
  },
  {
   "company": "Affirm",
@@ -410,11 +412,11 @@
  },
  {
   "company": "Affirm",
-  "title": "Senior Software Engineer, Backend (PBA - Growth)",
+  "title": "Senior Software Engineer, Backend (PBA - Core)",
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7808384003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
   "jd_fetched": true,
   "jd_keywords": [
    "apis",
@@ -604,7 +606,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207671003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003",
   "jd_fetched": true,
   "jd_keywords": [
    "aws",
@@ -614,7 +616,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "5987 chars"
+  "jd_note": "6779 chars"
  },
  {
   "company": "Affirm",
@@ -676,7 +678,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
   "jd_fetched": true,
   "jd_keywords": [
    "apis",
@@ -685,7 +687,7 @@
    "on-call",
    "react"
   ],
-  "jd_note": "5547 chars"
+  "jd_note": "5912 chars"
  },
  {
   "company": "Affirm",
@@ -693,14 +695,21 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7749755003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
   "jd_fetched": true,
   "jd_keywords": [
+   "agentic",
+   "airflow",
    "https",
+   "javascript",
    "on-call",
-   "pipelines"
+   "pipelines",
+   "python",
+   "react",
+   "spark",
+   "sql"
   ],
-  "jd_note": "5540 chars"
+  "jd_note": "6979 chars"
  },
  {
   "company": "Affirm",
@@ -744,7 +753,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003",
   "jd_fetched": true,
   "jd_keywords": [
    "agentic",
@@ -755,7 +764,7 @@
    "python",
    "react"
   ],
-  "jd_note": "6790 chars"
+  "jd_note": "7094 chars"
  },
  {
   "company": "Airbnb",
@@ -994,28 +1003,6 @@
    "terraform"
   ],
   "jd_note": "6866 chars"
- },
- {
-  "company": "Airwallex",
-  "title": "Senior Software Engineer, AI Tooling",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://jobs.ashbyhq.com/airwallex/d943812b-edf6-4f92-bce3-1bbab2d8a480",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "c++",
-   "etl",
-   "go",
-   "incident response",
-   "kubernetes",
-   "linux",
-   "pipelines",
-   "platform engineering",
-   "python"
-  ],
-  "jd_note": "5442 chars"
  },
  {
   "company": "Airwallex",
@@ -1305,28 +1292,6 @@
    "pytorch"
   ],
   "jd_note": "4656 chars"
- },
- {
-  "company": "Airwallex",
-  "title": "Software Engineer, AI Tooling",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "SDE2/mid",
-  "url": "https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "c++",
-   "etl",
-   "go",
-   "incident response",
-   "kubernetes",
-   "linux",
-   "pipelines",
-   "platform engineering",
-   "python"
-  ],
-  "jd_note": "5442 chars"
  },
  {
   "company": "Airwallex",
@@ -1708,60 +1673,6 @@
   "jd_note": "3393 chars"
  },
  {
-  "company": "Anyscale",
-  "title": "Site Reliability Engineer, Platform Infrastructure (Foundations)",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "SDE2/mid",
-  "url": "https://jobs.ashbyhq.com/anyscale/23733eb9-f839-4209-b191-36cb0ff5b973",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "aws",
-   "azure",
-   "distributed systems",
-   "gcp",
-   "go",
-   "grafana",
-   "kubernetes",
-   "linux",
-   "machine learning",
-   "ml",
-   "observability",
-   "on-call",
-   "openai",
-   "prometheus",
-   "python",
-   "site reliability"
-  ],
-  "jd_note": "3917 chars"
- },
- {
-  "company": "Anyscale",
-  "title": "Software Engineer, ML Developer Experience",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "SDE2/mid",
-  "url": "https://jobs.ashbyhq.com/anyscale/81c3c26a-71e3-4c4c-a88e-88c538a169be",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "api",
-   "apis",
-   "distributed systems",
-   "llm",
-   "machine learning",
-   "ml",
-   "mlops",
-   "observability",
-   "openai",
-   "pytorch",
-   "sdk",
-   "system design"
-  ],
-  "jd_note": "5556 chars"
- },
- {
   "company": "Astronomer",
   "title": "Software Engineer, AI Orchestration (OSS) - Bay Area",
   "location": "Remote",
@@ -2107,32 +2018,6 @@
    "clickhouse"
   ],
   "jd_note": "4506 chars"
- },
- {
-  "company": "ClickHouse",
-  "title": "Data Platform Engineer",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "SDE2/mid",
-  "url": "https://jobs.ashbyhq.com/clickhouse/6d2d05da-c1f4-4ff6-9d02-a30306940857",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "airflow",
-   "aws",
-   "ci/cd",
-   "clickhouse",
-   "data warehouse",
-   "dbt",
-   "elt",
-   "etl",
-   "github actions",
-   "pipelines",
-   "python",
-   "s3",
-   "sql"
-  ],
-  "jd_note": "4311 chars"
  },
  {
   "company": "ClickHouse",
@@ -2939,6 +2824,31 @@
  },
  {
   "company": "Cohere",
+  "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
+  "location": "Remote",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "agentic",
+   "ai",
+   "aws",
+   "azure",
+   "ci/cd",
+   "devops",
+   "gcp",
+   "genai",
+   "generative ai",
+   "git",
+   "helm",
+   "kubernetes",
+   "pipelines"
+  ],
+  "jd_note": "6124 chars"
+ },
+ {
+  "company": "Cohere",
   "title": "Software Engineer, Data Infrastructure",
   "location": "Remote",
   "tag": "数据/AI",
@@ -3015,6 +2925,74 @@
  },
  {
   "company": "Cohere",
+  "title": "Software Engineer, Product Infrastructure — Cloud Platform",
+  "location": "Remote",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "ai",
+   "aws",
+   "azure",
+   "gcp",
+   "helm",
+   "infrastructure as code",
+   "kubernetes",
+   "on-call",
+   "python",
+   "terraform",
+   "tls"
+  ],
+  "jd_note": "5320 chars"
+ },
+ {
+  "company": "Cohere",
+  "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
+  "location": "Remote",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "ai",
+   "aws",
+   "azure",
+   "distributed systems",
+   "gcp",
+   "kubernetes",
+   "observability",
+   "python"
+  ],
+  "jd_note": "5444 chars"
+ },
+ {
+  "company": "Cohere",
+  "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+  "location": "Remote",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "agentic",
+   "ai",
+   "aws",
+   "azure",
+   "distributed systems",
+   "gcp",
+   "grafana",
+   "incident response",
+   "kubernetes",
+   "observability",
+   "on-call",
+   "prometheus",
+   "python"
+  ],
+  "jd_note": "5321 chars"
+ },
+ {
+  "company": "Cohere",
   "title": "Software Engineer, Security",
   "location": "Remote",
   "tag": "通用后端",
@@ -3082,27 +3060,29 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072",
+  "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
    "api",
-   "api design",
-   "apis",
-   "caching",
-   "distributed systems",
+   "aws",
+   "datadog",
+   "etl",
+   "event-driven",
    "generative ai",
-   "go",
+   "golang",
+   "graphql",
+   "grpc",
    "http",
    "https",
-   "incident response",
-   "ml",
-   "observability",
-   "on-call",
-   "react",
-   "typescript"
+   "kafka",
+   "kubernetes",
+   "nosql",
+   "sql",
+   "system design",
+   "terraform"
   ],
-  "jd_note": "7064 chars"
+  "jd_note": "6384 chars"
  },
  {
   "company": "Coinbase",
@@ -3589,29 +3569,6 @@
  },
  {
   "company": "Coinbase",
-  "title": "Software Engineer- Money Movement",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "SDE2/mid",
-  "url": "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "apis",
-   "aws",
-   "distributed systems",
-   "gcp",
-   "generative ai",
-   "go",
-   "http",
-   "https",
-   "java",
-   "system design"
-  ],
-  "jd_note": "6308 chars"
- },
- {
-  "company": "Coinbase",
   "title": "Threat Intelligence Platform Engineer",
   "location": "Remote",
   "tag": "数据/AI",
@@ -3652,97 +3609,12 @@
   "jd_note": "7347 chars"
  },
  {
-  "company": "Databricks",
-  "title": "Senior Software Engineer - Distributed Data Systems",
-  "location": "Seattle",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6936994002",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "aws",
-   "azure",
-   "data warehouse",
-   "databricks",
-   "delta lake",
-   "distributed systems",
-   "etl",
-   "go",
-   "hadoop",
-   "https",
-   "java",
-   "machine learning",
-   "pipelines",
-   "s3",
-   "scala",
-   "spark",
-   "sql"
-  ],
-  "jd_note": "6699 chars"
- },
- {
-  "company": "Databricks",
-  "title": "Senior Software Engineer - Fullstack",
-  "location": "Seattle",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544403002",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "angular",
-   "aws",
-   "azure",
-   "c#",
-   "c++",
-   "databricks",
-   "docker",
-   "gcp",
-   "go",
-   "https",
-   "java",
-   "javascript",
-   "node.js",
-   "pipelines",
-   "python",
-   "react",
-   "scala",
-   "sql"
-  ],
-  "jd_note": "6183 chars"
- },
- {
-  "company": "Discord",
-  "title": "Senior Software Engineer, Enterprise Platform",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/discord/jobs/8958889002",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "api",
-   "apis",
-   "ci/cd",
-   "go",
-   "https",
-   "infrastructure as code",
-   "oauth",
-   "pipelines",
-   "python",
-   "terraform",
-   "typescript"
-  ],
-  "jd_note": "5968 chars"
- },
- {
   "company": "Dropbox",
   "title": "Backend Product Software Engineer",
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701",
+  "url": "https://jobs.dropbox.com/listing/7752226?gh_jid=7752226",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -3754,7 +3626,7 @@
    "python",
    "rust"
   ],
-  "jd_note": "10729 chars"
+  "jd_note": "10392 chars"
  },
  {
   "company": "Dropbox",
@@ -3775,24 +3647,6 @@
    "python"
   ],
   "jd_note": "15272 chars"
- },
- {
-  "company": "Dropbox",
-  "title": "Infrastructure Software Engineer",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "SDE2/mid",
-  "url": "https://jobs.dropbox.com/listing/7172713?gh_jid=7172713",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "c++",
-   "go",
-   "https",
-   "java",
-   "on-call",
-   "python"
-  ],
-  "jd_note": "9899 chars"
  },
  {
   "company": "Dropbox",
@@ -3822,7 +3676,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "Senior",
-  "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+  "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -3957,6 +3811,40 @@
    "system design"
   ],
   "jd_note": "4689 chars"
+ },
+ {
+  "company": "ElevenLabs",
+  "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+  "location": "Remote",
+  "tag": "通用后端",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/elevenlabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "ai",
+   "apis",
+   "stream processing",
+   "system design"
+  ],
+  "jd_note": "5428 chars"
+ },
+ {
+  "company": "ElevenLabs",
+  "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+  "location": "Remote",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/elevenlabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "ai",
+   "api",
+   "apis",
+   "go",
+   "oauth",
+   "system design"
+  ],
+  "jd_note": "6109 chars"
  },
  {
   "company": "ElevenLabs",
@@ -4330,34 +4218,6 @@
  },
  {
   "company": "GitLab",
-  "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8704363002",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "apis",
-   "gitlab",
-   "go",
-   "graphql",
-   "grpc",
-   "https",
-   "javascript",
-   "langchain",
-   "llm",
-   "observability",
-   "on-call",
-   "python",
-   "rails",
-   "ruby"
-  ],
-  "jd_note": "9421 chars"
- },
- {
-  "company": "GitLab",
   "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
   "location": "Remote",
   "tag": "数据/AI",
@@ -4457,7 +4317,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -4471,14 +4331,39 @@
    "helm",
    "https",
    "kubernetes",
-   "observability",
    "on-call",
    "postgresql",
    "rails",
    "ruby",
    "rust"
   ],
-  "jd_note": "8866 chars"
+  "jd_note": "8766 chars"
+ },
+ {
+  "company": "GitLab",
+  "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+  "location": "Remote",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "ai",
+   "gitlab",
+   "google cloud",
+   "graphql",
+   "grpc",
+   "https",
+   "kubernetes",
+   "llm",
+   "on-call",
+   "pipelines",
+   "prompt",
+   "python",
+   "rails",
+   "ruby"
+  ],
+  "jd_note": "11872 chars"
  },
  {
   "company": "GitLab",
@@ -4552,23 +4437,21 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955480002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002",
   "jd_fetched": true,
   "jd_keywords": [
-   "agentic",
+   "agile",
    "ai",
-   "apis",
-   "distributed systems",
-   "event-driven",
    "gitlab",
+   "high availability",
    "https",
-   "incident response",
    "on-call",
-   "performance tuning",
-   "prompt",
-   "prompt engineering"
+   "postgresql",
+   "rails",
+   "ruby",
+   "sql"
   ],
-  "jd_note": "9176 chars"
+  "jd_note": "11395 chars"
  },
  {
   "company": "GitLab",
@@ -4736,7 +4619,7 @@
    "olap",
    "rust"
   ],
-  "jd_note": "11297 chars"
+  "jd_note": "11041 chars"
  },
  {
   "company": "Grafana Labs",
@@ -4763,7 +4646,7 @@
    "olap",
    "rust"
   ],
-  "jd_note": "11297 chars"
+  "jd_note": "11041 chars"
  },
  {
   "company": "Grafana Labs",
@@ -5004,64 +4887,6 @@
    "typescript"
   ],
   "jd_note": "8612 chars"
- },
- {
-  "company": "Grafana Labs",
-  "title": "Senior Software Engineer - Platform InfraSec | Canada | Remote",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6281744004",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "aws",
-   "azure",
-   "distributed systems",
-   "eks",
-   "gcp",
-   "go",
-   "grafana",
-   "http",
-   "https",
-   "infrastructure as code",
-   "kubernetes",
-   "observability",
-   "on-call",
-   "openai",
-   "python",
-   "terraform"
-  ],
-  "jd_note": "10457 chars"
- },
- {
-  "company": "Grafana Labs",
-  "title": "Senior Software Engineer - Platform InfraSec | US | Remote",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6281742004",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "aws",
-   "azure",
-   "distributed systems",
-   "eks",
-   "gcp",
-   "go",
-   "grafana",
-   "http",
-   "https",
-   "infrastructure as code",
-   "kubernetes",
-   "observability",
-   "on-call",
-   "openai",
-   "python",
-   "terraform"
-  ],
-  "jd_note": "11547 chars"
  },
  {
   "company": "Harvey",
@@ -5323,30 +5148,6 @@
  },
  {
   "company": "Honeycomb",
-  "title": "Senior Software Engineer II - Agentic Intelligence",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5485706008",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "bedrock",
-   "evals",
-   "go",
-   "https",
-   "kubernetes",
-   "llm",
-   "observability",
-   "on-call",
-   "prompt",
-   "rag"
-  ],
-  "jd_note": "12646 chars"
- },
- {
-  "company": "Honeycomb",
   "title": "Senior Software Engineer II - Storage",
   "location": "Remote",
   "tag": "通用后端",
@@ -5373,44 +5174,6 @@
   "jd_keywords": [],
   "jd_note": "no real JD url (careers homepage or missing)",
   "carried": true
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8447856",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "airflow",
-   "apache iceberg",
-   "clickhouse",
-   "databricks",
-   "dbt",
-   "delta lake",
-   "distributed systems",
-   "event-driven",
-   "flink",
-   "gdpr",
-   "https",
-   "iceberg",
-   "kafka",
-   "llm",
-   "ml",
-   "observability",
-   "performance tuning",
-   "pipelines",
-   "postgres",
-   "python",
-   "scala",
-   "snowflake",
-   "spark",
-   "sql",
-   "streaming"
-  ],
-  "jd_note": "6912 chars"
  },
  {
   "company": "Instacart",
@@ -5448,113 +5211,6 @@
  },
  {
   "company": "Instacart",
-  "title": "Senior Software Engineer II - Core Experience, Page Builder",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8477668",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "aws",
-   "caching",
-   "gcp",
-   "go",
-   "https",
-   "observability",
-   "python",
-   "rails",
-   "ruby"
-  ],
-  "jd_note": "7485 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8444149",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "airflow",
-   "apache iceberg",
-   "clickhouse",
-   "databricks",
-   "dbt",
-   "delta lake",
-   "distributed systems",
-   "event-driven",
-   "flink",
-   "gdpr",
-   "https",
-   "iceberg",
-   "kafka",
-   "llm",
-   "ml",
-   "observability",
-   "performance tuning",
-   "pipelines",
-   "postgres",
-   "python",
-   "scala",
-   "snowflake",
-   "spark",
-   "sql",
-   "streaming"
-  ],
-  "jd_note": "7683 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer II - Enterprise AI",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8477852",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "apis",
-   "embeddings",
-   "go",
-   "https",
-   "llm",
-   "machine learning",
-   "observability",
-   "pipelines",
-   "python",
-   "sql",
-   "typescript"
-  ],
-  "jd_note": "9255 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer II - Enterprise Foundations",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8304279",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "aws",
-   "distributed systems",
-   "gcp",
-   "go",
-   "https",
-   "ml",
-   "observability",
-   "python",
-   "rails",
-   "ruby"
-  ],
-  "jd_note": "8848 chars"
- },
- {
-  "company": "Instacart",
   "title": "Senior Software Engineer II, Marketing Enablement & Technology",
   "location": "Remote",
   "tag": "通用后端",
@@ -5571,61 +5227,6 @@
    "python"
   ],
   "jd_note": "7336 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer II, Pricing & Incentives (Fulfillment)",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8412255",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "go",
-   "https",
-   "ml",
-   "system design"
-  ],
-  "jd_note": "5502 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer, Catalog Store",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8379682",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "apis",
-   "aws",
-   "c++",
-   "caching",
-   "cockroachdb",
-   "datadog",
-   "distributed systems",
-   "ec2",
-   "go",
-   "grpc",
-   "https",
-   "incident response",
-   "java",
-   "observability",
-   "on-call",
-   "performance tuning",
-   "pipelines",
-   "postgresql",
-   "python",
-   "redis",
-   "ruby",
-   "rust",
-   "s3",
-   "snowflake",
-   "sql",
-   "terraform"
-  ],
-  "jd_note": "8822 chars"
  },
  {
   "company": "Instacart",
@@ -5648,77 +5249,6 @@
    "python"
   ],
   "jd_note": "6793 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Senior Software Engineer, Fulfillment",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8315996",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "api",
-   "api design",
-   "event-driven",
-   "go",
-   "https",
-   "python",
-   "ruby",
-   "system design"
-  ],
-  "jd_note": "5369 chars"
- },
- {
-  "company": "Instacart",
-  "title": "Software Engineer II - Core Experience, Growth",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "SDE2/mid",
-  "url": "https://instacart.careers/job/?gh_jid=8443378",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "apis",
-   "aws",
-   "caching",
-   "django",
-   "docker",
-   "dynamodb",
-   "event-driven",
-   "fastapi",
-   "flask",
-   "gcp",
-   "go",
-   "grafana",
-   "grpc",
-   "https",
-   "java",
-   "kafka",
-   "kotlin",
-   "kubernetes",
-   "machine learning",
-   "microservices",
-   "mysql",
-   "node.js",
-   "nosql",
-   "observability",
-   "postgresql",
-   "prometheus",
-   "pub/sub",
-   "python",
-   "rails",
-   "react",
-   "redis",
-   "restful",
-   "ruby",
-   "spring",
-   "swift",
-   "typescript"
-  ],
-  "jd_note": "6889 chars"
  },
  {
   "company": "LangChain",
@@ -8965,6 +8495,32 @@
  },
  {
   "company": "Plaid",
+  "title": "Data Engineer",
+  "location": "Remote / Seattle",
+  "tag": "数据/AI",
+  "level": "SDE2/mid",
+  "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "airflow",
+   "data lake",
+   "data pipeline",
+   "dbt",
+   "flink",
+   "golang",
+   "ml",
+   "pipeline",
+   "pipelines",
+   "python",
+   "redshift",
+   "snowflake",
+   "spark",
+   "sql"
+  ],
+  "jd_note": "5711 chars"
+ },
+ {
+  "company": "Plaid",
   "title": "Senior Data Engineer",
   "location": "Remote / Seattle",
   "tag": "数据/AI",
@@ -9192,6 +8748,29 @@
   "jd_note": "4527 chars"
  },
  {
+  "company": "Qualtrics",
+  "title": "Software Engineer II - Persist & Connect",
+  "location": "Seattle",
+  "tag": "通用后端",
+  "level": "SDE2/mid",
+  "url": "https://www.qualtrics.com/careers/us/en/job/8448295?gh_jid=8448295",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "agile",
+   "ai",
+   "aws",
+   "distributed systems",
+   "dynamodb",
+   "elasticsearch",
+   "git",
+   "https",
+   "kinesis",
+   "redis",
+   "test automation"
+  ],
+  "jd_note": "9513 chars"
+ },
+ {
   "company": "Qumulo",
   "title": "Senior Systems Engineer (Southeast Region) - Hybrid Cloud Storage",
   "location": "Remote",
@@ -9213,6 +8792,30 @@
    "splunk"
   ],
   "jd_note": "4930 chars"
+ },
+ {
+  "company": "Qumulo",
+  "title": "Senior Systems Engineer (Texas) - Hybrid Cloud Storage",
+  "location": "Remote",
+  "tag": "通用后端",
+  "level": "Senior",
+  "url": "https://jobs.ashbyhq.com/qumulo/2c87ea37-cffb-48c7-91dc-e881de09ea3c",
+  "jd_fetched": true,
+  "jd_keywords": [
+   "ai",
+   "aws",
+   "azure",
+   "devops",
+   "gcp",
+   "google cloud",
+   "https",
+   "kubernetes",
+   "ml",
+   "observability",
+   "s3",
+   "splunk"
+  ],
+  "jd_note": "5532 chars"
  },
  {
   "company": "Quora (Poe)",
@@ -9614,7 +9217,7 @@
    "go",
    "llm"
   ],
-  "jd_note": "5008 chars"
+  "jd_note": "5370 chars"
  },
  {
   "company": "Reddit",
@@ -9777,7 +9380,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/6909093",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -9799,7 +9402,7 @@
    "scala",
    "spark"
   ],
-  "jd_note": "8004 chars"
+  "jd_note": "6923 chars"
  },
  {
   "company": "Reddit",
@@ -9829,37 +9432,6 @@
    "rust"
   ],
   "jd_note": "9250 chars"
- },
- {
-  "company": "Reddit",
-  "title": "Senior Software Engineer, AI & Science Platform",
-  "location": "Remote",
-  "tag": "数据/AI",
-  "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/8411613",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "ai",
-   "api",
-   "api design",
-   "apis",
-   "bigquery",
-   "ci/cd",
-   "code review",
-   "distributed systems",
-   "evals",
-   "http",
-   "https",
-   "incident response",
-   "llm",
-   "observability",
-   "python",
-   "react",
-   "spark",
-   "sql",
-   "typescript"
-  ],
-  "jd_note": "10282 chars"
  },
  {
   "company": "Reddit",
@@ -11706,7 +11278,7 @@
    "https",
    "kubernetes"
   ],
-  "jd_note": "3784 chars"
+  "jd_note": "3782 chars"
  },
  {
   "company": "Stripe",
@@ -12207,7 +11779,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4750580005",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4750594005",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -12224,7 +11796,7 @@
    "typescript",
    "xml"
   ],
-  "jd_note": "8488 chars"
+  "jd_note": "8487 chars"
  },
  {
   "company": "Tailscale",
@@ -12232,7 +11804,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733115005",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733116005",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -12243,7 +11815,7 @@
    "linux",
    "penetration testing"
   ],
-  "jd_note": "7471 chars"
+  "jd_note": "7472 chars"
  },
  {
   "company": "Tailscale",
@@ -12251,7 +11823,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732897005",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732874005",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -12261,7 +11833,7 @@
    "https",
    "rust"
   ],
-  "jd_note": "7919 chars"
+  "jd_note": "7920 chars"
  },
  {
   "company": "Tailscale",
@@ -12961,7 +12533,7 @@
    "sdk",
    "typescript"
   ],
-  "jd_note": "3162 chars"
+  "jd_note": "3101 chars"
  },
  {
   "company": "Twilio",
@@ -13022,85 +12594,6 @@
    "typescript"
   ],
   "jd_note": "9956 chars"
- },
- {
-  "company": "Twilio",
-  "title": "Software Development Engineer (L2)",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "apis",
-   "aws",
-   "distributed systems",
-   "go",
-   "http",
-   "https",
-   "javascript",
-   "pipeline",
-   "python",
-   "react",
-   "s3",
-   "typescript"
-  ],
-  "jd_note": "9882 chars"
- },
- {
-  "company": "Twilio",
-  "title": "Software Development Engineer (L3)",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "apis",
-   "aws",
-   "distributed systems",
-   "http",
-   "https",
-   "javascript",
-   "pipeline",
-   "python",
-   "react",
-   "s3",
-   "typescript"
-  ],
-  "jd_note": "9996 chars"
- },
- {
-  "company": "Twilio",
-  "title": "Software Development Engineer 3",
-  "location": "Remote",
-  "tag": "通用后端",
-  "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760",
-  "jd_fetched": true,
-  "jd_keywords": [
-   "agentic",
-   "ai",
-   "apis",
-   "aws",
-   "azure",
-   "distributed systems",
-   "etl",
-   "gcp",
-   "hadoop",
-   "http",
-   "https",
-   "javascript",
-   "kafka",
-   "react",
-   "spark",
-   "typescript"
-  ],
-  "jd_note": "11779 chars"
  },
  {
   "company": "Twilio",
@@ -13269,29 +12762,24 @@
   "jd_note": "5410 chars"
  },
  {
-  "company": "Zapier",
-  "title": "Sr. Backend Engineer",
+  "company": "Vercel",
+  "title": "Software Engineer, Trust & Safety",
   "location": "Remote",
   "tag": "通用后端",
-  "level": "Senior",
-  "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+  "level": "SDE2/mid",
+  "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
   "jd_fetched": true,
   "jd_keywords": [
-   "ai",
-   "apis",
-   "argocd",
-   "gitlab",
-   "go",
-   "grafana",
-   "helm",
-   "kubernetes",
-   "node.js",
-   "observability",
-   "on-call",
-   "postmortem",
-   "terraform",
+   "agentic",
+   "https",
+   "javascript",
+   "llm",
+   "openai",
+   "pipelines",
+   "prompt",
+   "prompt engineering",
    "typescript"
   ],
-  "jd_note": "9864 chars"
+  "jd_note": "5498 chars"
  }
 ]

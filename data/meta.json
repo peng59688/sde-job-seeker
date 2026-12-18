@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17",
- "jobs": 586,
+ "updated_at": "2026-12-18",
+ "jobs": 569,
  "companies": 181,
- "companies_with_jobs": 70,
+ "companies_with_jobs": 69,
  "carried_over": 5,
  "errors": [
   "LinkedIn: HTTPError HTTP Error 404: Not Found",
