@@ -195,7 +195,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
   "jd_fetched": true,
   "jd_keywords": [
    "agentic",
@@ -217,7 +217,7 @@
    "spark",
    "streaming"
   ],
-  "jd_note": "9103 chars"
+  "jd_note": "7827 chars"
  },
  {
   "company": "Affirm",
@@ -273,7 +273,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
   "jd_fetched": true,
   "jd_keywords": [
    "aws",
@@ -284,7 +284,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "6375 chars"
+  "jd_note": "8382 chars"
  },
  {
   "company": "Affirm",
@@ -311,7 +311,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8034649003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -328,7 +328,7 @@
    "python",
    "system design"
   ],
-  "jd_note": "7592 chars"
+  "jd_note": "9711 chars"
  },
  {
   "company": "Affirm",
@@ -336,7 +336,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8181191003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8181193003",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -351,7 +351,7 @@
    "python",
    "test automation"
   ],
-  "jd_note": "7057 chars"
+  "jd_note": "7126 chars"
  },
  {
   "company": "Affirm",
@@ -380,7 +380,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201465003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201463003",
   "jd_fetched": true,
   "jd_keywords": [
    "aws",
@@ -393,7 +393,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "6540 chars"
+  "jd_note": "6401 chars"
  },
  {
   "company": "Affirm",
@@ -433,7 +433,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040406003",
   "jd_fetched": true,
   "jd_keywords": [
    "apis",
@@ -445,7 +445,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "5839 chars"
+  "jd_note": "6073 chars"
  },
  {
   "company": "Affirm",
@@ -585,7 +585,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040753003",
   "jd_fetched": true,
   "jd_keywords": [
    "apis",
@@ -593,7 +593,7 @@
    "kotlin",
    "python"
   ],
-  "jd_note": "5827 chars"
+  "jd_note": "6012 chars"
  },
  {
   "company": "Affirm",
@@ -623,7 +623,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
   "jd_fetched": true,
   "jd_keywords": [
    "aws",
@@ -633,7 +633,7 @@
    "on-call",
    "python"
   ],
-  "jd_note": "6196 chars"
+  "jd_note": "5721 chars"
  },
  {
   "company": "Affirm",
@@ -695,7 +695,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
   "jd_fetched": true,
   "jd_keywords": [
    "apis",
@@ -704,7 +704,7 @@
    "on-call",
    "react"
   ],
-  "jd_note": "5547 chars"
+  "jd_note": "5912 chars"
  },
  {
   "company": "Affirm",
@@ -2944,27 +2944,29 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072",
+  "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
    "api",
-   "api design",
-   "apis",
-   "caching",
-   "distributed systems",
+   "aws",
+   "datadog",
+   "etl",
+   "event-driven",
    "generative ai",
-   "go",
+   "golang",
+   "graphql",
+   "grpc",
    "http",
    "https",
-   "incident response",
-   "ml",
-   "observability",
-   "on-call",
-   "react",
-   "typescript"
+   "kafka",
+   "kubernetes",
+   "nosql",
+   "sql",
+   "system design",
+   "terraform"
   ],
-  "jd_note": "7064 chars"
+  "jd_note": "6384 chars"
  },
  {
   "company": "Coinbase",
@@ -3070,7 +3072,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163",
+  "url": "https://www.coinbase.com/careers/positions/7930686?gh_jid=7930686",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -3089,7 +3091,7 @@
    "python",
    "ruby"
   ],
-  "jd_note": "6974 chars"
+  "jd_note": "7065 chars"
  },
  {
   "company": "Coinbase",
@@ -3364,18 +3366,24 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
+  "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
-   "distributed systems",
    "generative ai",
-   "golang",
+   "go",
    "http",
    "https",
-   "python"
+   "langchain",
+   "llm",
+   "pipelines",
+   "prompt",
+   "prompt engineering",
+   "python",
+   "snowflake",
+   "vulnerability"
   ],
-  "jd_note": "5727 chars"
+  "jd_note": "6330 chars"
  },
  {
   "company": "Coinbase",
@@ -3558,7 +3566,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "Senior",
-  "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+  "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -3573,7 +3581,7 @@
    "shell",
    "sql"
   ],
-  "jd_note": "14594 chars"
+  "jd_note": "14928 chars"
  },
  {
   "company": "Dropbox",
@@ -3581,7 +3589,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "Senior",
-  "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
+  "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -3592,7 +3600,7 @@
    "python",
    "sql"
   ],
-  "jd_note": "15476 chars"
+  "jd_note": "15810 chars"
  },
  {
   "company": "ElevenLabs",
@@ -4199,7 +4207,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -4213,13 +4221,14 @@
    "helm",
    "https",
    "kubernetes",
+   "observability",
    "on-call",
    "postgresql",
    "rails",
    "ruby",
    "rust"
   ],
-  "jd_note": "8766 chars"
+  "jd_note": "8866 chars"
  },
  {
   "company": "GitLab",
@@ -5036,7 +5045,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5389582008",
+  "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5389580008",
   "jd_fetched": true,
   "jd_keywords": [
    "go",
@@ -5099,7 +5108,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8141533",
+  "url": "https://instacart.careers/job/?gh_jid=8141535",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -5110,7 +5119,7 @@
    "pipelines",
    "python"
   ],
-  "jd_note": "7336 chars"
+  "jd_note": "6565 chars"
  },
  {
   "company": "Instacart",
@@ -5118,7 +5127,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://instacart.careers/job/?gh_jid=8240352",
+  "url": "https://instacart.careers/job/?gh_jid=8240350",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -5132,7 +5141,7 @@
    "observability",
    "python"
   ],
-  "jd_note": "6793 chars"
+  "jd_note": "7564 chars"
  },
  {
   "company": "LangChain",
@@ -9264,7 +9273,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "Senior",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/6909093",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -9286,7 +9295,7 @@
    "scala",
    "spark"
   ],
-  "jd_note": "6923 chars"
+  "jd_note": "8004 chars"
  },
  {
   "company": "Reddit",
@@ -11634,7 +11643,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733116005",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733115005",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -11645,7 +11654,7 @@
    "linux",
    "penetration testing"
   ],
-  "jd_note": "7472 chars"
+  "jd_note": "7471 chars"
  },
  {
   "company": "Tailscale",
@@ -11653,7 +11662,7 @@
   "location": "Remote",
   "tag": "数据/AI",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732874005",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732897005",
   "jd_fetched": true,
   "jd_keywords": [
    "ai",
@@ -11663,7 +11672,7 @@
    "https",
    "rust"
   ],
-  "jd_note": "7920 chars"
+  "jd_note": "7919 chars"
  },
  {
   "company": "Tailscale",
@@ -11671,7 +11680,7 @@
   "location": "Remote",
   "tag": "通用后端",
   "level": "SDE2/mid",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4721713005",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4721714005",
   "jd_fetched": true,
   "jd_keywords": [
    "agentic",
@@ -11687,7 +11696,7 @@
    "python",
    "rust"
   ],
-  "jd_note": "11455 chars"
+  "jd_note": "11454 chars"
  },
  {
   "company": "Tanium",
